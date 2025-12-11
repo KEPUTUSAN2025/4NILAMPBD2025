@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Semak Keputusan - Sekolah</title>
+  <style>
+    :root{--primary:#0b5a3c; --accent:#f6c84c; --bg:#fbfbfb; --card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#083427;background:linear-gradient(180deg,#f7fff9 0%,var(--bg) 100%)}
+    header{background:var(--primary);color:white;padding:18px 16px;display:flex;align-items:center;gap:12px}
+    header img.logo{height:56px;width:56px;border-radius:8px;background:white;padding:6px;object-fit:contain}
+    header h1{font-size:18px;margin:0}
+    main{max-width:900px;margin:24px auto;padding:0 16px}
+    .card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 20px rgba(7,52,39,0.08)}
+    label{display:block;font-weight:600;margin-bottom:8px;color:var(--primary)}
+    select,button{width:100%;padding:12px;border-radius:10px;border:1px solid #e6e6e6;font-size:16px}
+    .controls{display:flex;gap:12px;margin-top:12px}
+    .controls button{flex:1;background:var(--primary);color:white;border:none;cursor:pointer}
+    .info{margin-top:14px;color:#375a4a}
+    footer{text-align:center;color:#6b6b6b;font-size:13px;margin:18px 0}
+    @media(min-width:600px){.controls{flex-direction:row}}
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="assets/logo.png" alt="Logo Sekolah" />
+    <div>
+      <h1>Portal Semakan Keputusan - Sekolah Agama</h1>
+      <div style="font-size:13px;opacity:0.9">Pilih nama pelajar untuk membuka keputusan (PDF)</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <label for="nama">Pilih Nama Pelajar</label>
+      <select id="nama">
+        <option value="">-- Pilih Nama --</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1O98wE7zEHMp_eYhcr1xqZwFrKhNxj6RV">ABID DANIAL BIN SHAHRUL ZAMANI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1lJOXJYWzifo_NEwsq53ilAiGb2zEKYXG">ADIB IZZAN BIN MOHAMMAD FAIZAN</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1xmfCiqHN0uWzSMgrRPvf6g4KNigWm-0f">AMMAR HAFIZ BIN MOHD SANI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1FDlNtjztsEccNDwmYN50ec89IhjeLKCZ">MUHAMAD AFQAR ARRYAN BIN MOHD ZAWAWI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1szsBctccXHwf_1voCOgcvDdclvbcKGq6">MUHAMAD FARID DANIAL BIN SAZALI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1sda7c1Ps0iAy0wdry8nbdnrvCj-XM1am">MUHAMMAD ADIB SYAQIR BIN SOLEH</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1GzKuXosg-w_nP5iPEToxo_U27QrpkJPn">MUHAMMAD AIREL FIRHAN BIN MOHAMAD FISOL</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1QxlRgvNpGmnCKFkAx8-GVNfbNpb7Ojyh">MUHAMMAD AKIF MUSTAQIM BIN ABDULLAH</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1HbZNkczwFMdyT6DzjDcBzu8raNbLSRly">MUHAMMAD AMMAR FIRDAUS BIN MOHAMAD SAIFUL</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1WHZQ5OysSo057X0HTTxUeUS5fthrT24E">MUHAMMAD &#x27;AQIB DANISH BIN ZAWAWI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1-8EtteyH4ZUDmHi_eKoSnCZHbqeuSKUk">MUHAMMAD DANIYAL HAZIQ BIN MOHD HARIS</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1dqCam8tGQDm5dhmFEWZyLHQCBdPR-YZf">MUHAMMAD FAEEZ NUQMAN BIN MOHD FAZLI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1D1ptGrjIxEg8_aTMJ7J3VZI_VHOE_tio">MUHAMMAD FAUZAN AMSYAR B. FARIZAL AHSUAR</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1q1NwUxB6W9n-5xeeDbF_g6b0pJvWGCCL">MUHAMMAD HAKIM BIN MOHD NIZAM</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1j82mPiACYI1iyLLNc2vUDfbfaKlc1nT3">MUHAMMAD HAKIMI BIN JAAFAR</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1dTSMlGeIqt7QEDTHDFusV92YJUrEMi1v">MUHAMMAD HAZIQ RAYYAN BIN MUHD FIRDAUS SHAHRIZAL</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1o4GBuaw6rBIG1N49lTne8YocXJZRwMx6">MUHAMMAD IZZUDDIN BIN MOHD YASSEN</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1Jo1nHS92cBlp4K0skhRY_2NlqJ5SAsaP">MUHAMMAD NAQIB ZULFARIZ BIN YUSRIZAL</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1SauZtmfHCliFH7gLCi1DqJPJDDZ5IXrX">MUHAMMAD ZIYAD AISY BIN MOHD AZHAN</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1NcVxl9dO-yikyUgZVCk2p9rIMzI_xIGt">MUHD RIZQI AMJAD BIN SU&#x27;UD</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1KxbDC6ppAKhO7BU4fCr0vIik2ZwWndBM">A&#x27;BIDATUL HANNAN BINTI NORHISHAM</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1-sk5TeLc_u2jBWhnISDweyx6hJOViZ7r">ADARA NUR ZAHRA BINTI RAMIZI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1xCug1a1zOkbZlhkPXfPO4w8L-uLjsdgz">ADRA NUR MEDINA BINTI MOHD IKHMAL</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=17NHUFG-BKr3E8XYfiu_hv62pW-aC1nGh">AMRA DALYSA BINTI NOR RASIDEN</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1O2zIn3KMz6Lqqwg_YbDKPzkoamHswUI-">ANNESA SOFEA BINTI MOHD DANISH ISKANDAR</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1pO5FMNc_GtRWmMMvkZsUwOm9WiAn5LvA">HASYA QASDINA BINTI MOHD.AMLI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=15g7KcObSq5DwaTyxezK3VnXIG_wd2We4">MELATI AZ-ZAHRA BINTI MUHAMMAD NIZAMUDDIN</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1ZF4iKGjO__CaMH1Q2losBvs-YgkvcNpG">NIK KHYLLA ZAHRA ZULAISHA BINTI NIK ZULKIPLI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1tC1bIejEXJ41b7IVJMObftN58N9Vnmrj">NUR DAMIA ISLAMI BINTI ABDULLAH</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1UbfGqImwDn6fgBRuDAv98fuBrF-aWMpM">NUR FADWA QATHRUNNADA BINTI MOHAMAD FAIZAL</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1i8ltst6lTQ6fPzFAJW2L46Z-yYZi8cJ0">NUR ILLYA ZAHRA BINTI ABD HAKEEM</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=10aR88GYOOMnsmy8yoRGcawvBc19OI1MF">NUR IMANI BINTI MOHD YAZRI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1i2TzVTqT3hNx2D_NsrVsKbs1r3-0YY04">NUR QAIREEN ALISHA BINTI MUHD FAEZ</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1xWpZl2RWw3LctK42pDHm8wflFeztC8KD">NUR RANIA  ZAHRA BINTI MOHAMMAD ASHAARI</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1TNtPDbGcOxH2PWMP4jZZppaiR_95Iez1">NUR RIZQ EIRDEENA BINTI MOHD EHSAN</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1TdoWbTsTBF5Wh-d6-8CuFFCh5R0AqKCv">PUTERI NURQISYA AMANI BINTI MUHAMMAD FAIZAL</option>
+      <option value="https://drive.google.com/uc?export=download&amp;id=1YfusEVssI0gIYUAzPR-ngl5lRVF_t6Jh">QAIRINA BINTI SHAREZA</option>
+      </select>
+
+      <div class="controls">
+        <button id="btnOpen">Buka Keputusan</button>
+        <a id="btnDownload" href="#" download>Muat Turun (PDF)</a>
+      </div>
+
+      <div class="info" id="info">Nama: <strong id="namer">-</strong></div>
+    </div>
+
+    <footer>
+      &copy; 2025 Sekolah Agama. Direka responsif untuk web & telefon.
+    </footer>
+  </main>
+
+  <script>
+    const select = document.getElementById('nama');
+    const btn = document.getElementById('btnOpen');
+    const btnDown = document.getElementById('btnDownload');
+    const nameEl = document.getElementById('namer');
+
+    function setButtons(){
+      const url = select.value;
+      const nama = select.options[select.selectedIndex].text || '-';
+      nameEl.textContent = nama;
+      if(url){ btn.disabled=false; btnDown.href=url; btnDown.style.pointerEvents='auto'; btnDown.style.opacity=1; }
+      else { btn.disabled=true; btnDown.href='#'; btnDown.style.pointerEvents='none'; btnDown.style.opacity=0.6; }
+    }
+
+    select.addEventListener('change', setButtons);
+    btn.addEventListener('click', ()=>{ const url = select.value; if(url) window.open(url, '_blank'); });
+    select.addEventListener('blur', setButtons);
+    select.addEventListener('keydown', (e) => { if(e.key==='Enter') setButtons(); });
+  </script>
+</body>
+</html>
